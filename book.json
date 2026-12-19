@@ -1,0 +1,27 @@
+{
+  "slug": "explainable-anomaly-detection",
+  "title": "Human-Centered Explainable Anomaly Detection for Smart Manufacturing in Industry 5.0",
+  "subtitle": "Theories, Applications and Case Studies",
+  "name": "Human-Centered Explainable Anomaly Detection for Smart Manufacturing in Industry 5.0: Theories, Applications and Case Studies",
+  "year": 2026,
+  "isbn": "978-3-032-13656-5",
+  "ebook": "978-3-032-13657-2",
+  "doi": "10.1007/978-3-032-13657-2",
+  "publisher": "Springer",
+  "series": "Springer Series in Reliability Engineering",
+  "status": "Published",
+  "due": "",
+  "kind": "Edited book",
+  "people": [
+    "Kim Phuc Tran"
+  ],
+  "role": "Editor",
+  "url": "https://link.springer.com/book/10.1007/978-3-032-13657-2",
+  "question": "Is the motor faulty or just carrying a heavier load?",
+  "topic": "Explainable monitoring",
+  "description": "Temperature and vibration both depend on motor load. Score each reading against a fixed baseline, then account for the actual load. Each squared residual contributes points to the alert.",
+  "study": "Compare the high-load and mixed cases. Identify the channel contributing the most points. What additional observation would help you diagnose a cause?",
+  "lab_id": "04",
+  "repository": "https://github.com/kimphuctran/explainable-anomaly-detection",
+  "lab_url": "https://kimphuctran.github.io/explainable-anomaly-detection/"
+}
