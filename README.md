@@ -1,5 +1,7 @@
 # Human-Centered Explainable Anomaly Detection for Smart Manufacturing in Industry 5.0: Theories, Applications and Case Studies
 
+**English** · [Français](README.fr.md) · [Nederlands](README.nl.md) · [Tiếng Việt](README.vi.md)
+
 Editor · Kim Phuc Tran  
 Springer · 2026 · Springer Series in Reliability Engineering
 
